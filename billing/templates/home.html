@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container">
+<h2>💼 Welcome to Invoice Management System</h2>
+
+<div class="card">
+<p><b>Total Clients:</b> {{ total_clients }}</p>
+<p><b>Total Invoices:</b> {{ total_invoices }}</p>
+<p><b>Total Billing Amount:</b> ₹{{ total_amount }}</p>
+</div>
+
+<div class="card">
+<h3>Features:</h3>
+<ul>
+<li>Manage Clients</li>
+<li>Create and View Invoices</li>
+<li>Track Total Billing</li>
+<li>Send Contact Messages</li>
+</ul>
+</div>
+</div>
+{% endblock %}
